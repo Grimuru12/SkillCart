@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="SkillCart">
+    <resource name="FSharpSignatureData.SkillCart" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.SkillCart" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.SkillCart" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.SkillCart" action="remove"></resource>
+    <resource name="FSharpOptimizationData.SkillCart" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.SkillCart" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.SkillCart" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.SkillCart" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.SkillCart" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.SkillCart" action="remove"></resource>
+  </assembly>
+</linker>
